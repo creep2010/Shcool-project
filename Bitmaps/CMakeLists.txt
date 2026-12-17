@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.31.6)
+project(bitmap LANGUAGES CXX)
+add_executable(bitmap main.cpp Bitmap.cpp)
+target_compile_features(bitmap PRIVATE cxx_std_23)
+set_target_properties(bitmap PROPERTIES CXX_EXTENSIONS OFF)
